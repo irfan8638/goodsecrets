@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Good Secrets: curated entertainment and creator channels on Telegram.">
+<title>Good Secrets | Curated Telegram Channels</title>
+<style>
+:root{--bg:#07050f;--panel:#130d22;--panel2:#1b1230;--line:#3b2660;--violet:#9333ea;--lilac:#c084fc;--text:#f7f3ff;--muted:#b3a8cc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 85% 0,#2a1250 0,transparent 35%),var(--bg);color:var(--text);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:3px solid var(--lilac);outline-offset:3px}
+.wrap{width:min(1120px,93%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(7,5,15,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:70px}
+.logo{font-size:1.4rem;font-weight:800}.logo b{color:var(--lilac)}.logo small{display:block;font-size:.72rem;font-weight:400;color:var(--muted)}
+nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;font-size:.92rem}
+nav ul a{padding:7px 14px;border-radius:8px;color:var(--muted)}nav ul a:hover,nav ul a.on{background:var(--violet);color:#fff}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;font-weight:700;background:linear-gradient(100deg,#7e22ce,#a855f7);color:#fff;box-shadow:0 8px 26px rgba(147,51,234,.35)}
+.btn.ghost{background:transparent;border:1px solid var(--lilac);box-shadow:none}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:64px 0}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.85rem;color:#e9d5ff}
+h1{font-size:clamp(2.4rem,5.6vw,4.2rem);line-height:1.08;margin:18px 0 12px}h1 span,h2 span{color:var(--lilac)}
+.sub{color:var(--muted);font-size:1.1rem;margin:0 0 20px}
+.checks{display:flex;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:.9rem;margin-bottom:26px}.checks li{list-style:none}.checks li::before{content:"✓ ";color:var(--lilac)}
+.checks{padding:0}.actions{display:flex;gap:12px;flex-wrap:wrap}
+.frame{aspect-ratio:4/3;border:2px solid var(--violet);border-radius:24px;background:linear-gradient(135deg,#2b1650,#0f0a1c);display:grid;place-items:center;text-align:center;color:var(--muted);box-shadow:0 0 50px rgba(147,51,234,.3);overflow:hidden}
+.frame img{width:100%;height:100%;object-fit:cover}
+section{padding:46px 0}
+.head{text-align:center;margin-bottom:26px}.head h2{font-size:1.9rem;margin:0}.head p{color:var(--muted);margin:4px 0 0}
+.types{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.type{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 10px;text-align:center}
+.type i{display:block;font-style:normal;font-size:1.7rem;color:var(--lilac)}.type b{display:block}.type small{color:var(--muted)}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.plan{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px 24px;text-align:center}
+.plan.best{background:var(--panel2);border:2px solid var(--violet);box-shadow:0 0 34px rgba(147,51,234,.35)}
+.badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--violet);padding:2px 14px;border-radius:99px;font-size:.8rem;font-weight:700}
+.plan h3{margin:0;font-size:1.3rem}.plan .d{color:var(--muted);font-size:.92rem}
+.price{font-size:2.5rem;font-weight:800;margin:10px 0}.price small{font-size:.9rem;font-weight:400;color:var(--muted)}
+.plan ul{list-style:none;padding:0;margin:0 0 22px;text-align:left;color:var(--muted)}.plan li{padding:3px 0}.plan li::before{content:"✓ ";color:var(--lilac)}
+.plan .btn{display:block}
+.chips{display:grid;grid-template-columns:repeat(8,1fr);gap:10px}
+.chip{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 6px;text-align:center;font-size:.88rem;font-weight:600}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.shot{aspect-ratio:4/3;border:1px solid var(--violet);border-radius:12px;background:linear-gradient(135deg,#2b1650,#120c20);display:grid;place-items:center;color:var(--muted);font-size:.88rem;overflow:hidden}.shot img{width:100%;height:100%;object-fit:cover}
+.why{display:grid;grid-template-columns:repeat(5,1fr)}.why div{text-align:center;padding:6px 14px;border-right:1px solid var(--line)}.why div:last-child{border:0}
+.why b{display:block}.why span{color:var(--muted);font-size:.88rem}
+.cta{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:26px;align-items:center;background:linear-gradient(120deg,#22123d,#0f0a1c);border:1px solid var(--violet);border-radius:20px;padding:32px}
+.cta h2{margin:0 0 8px}.cta p{color:var(--muted);margin:0 0 16px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px}.card h3{margin:0 0 8px}.card p{margin:4px 0}
+.script{font:italic 700 1.8rem Georgia,serif;color:var(--lilac);text-align:center;line-height:1.3}
+footer{padding:26px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;text-align:center}
+@media(max-width:900px){nav ul{display:none}.hero{grid-template-columns:1fr}.types{grid-template-columns:repeat(3,1fr)}.plans{grid-template-columns:1fr}.chips{grid-template-columns:repeat(4,1fr)}.gallery{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr 1fr;gap:16px}.why div{border:0}.cta{grid-template-columns:1fr}}
+@media(max-width:520px){.types{grid-template-columns:1fr 1fr}.chips{grid-template-columns:1fr 1fr}.gallery,.why{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#home">Good <b>Secrets</b><small>Curated entertainment hub</small></a>
+<ul><li><a class="on" href="#home">Home</a></li><li><a href="#channels">Channels</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#categories">Content</a></li><li><a href="#why">Why us</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="btn" href="#contact">Contact now</a>
+</nav></div></header>
+<main>
+<div class="wrap hero" id="home">
+<div>
+<span class="pill">Premium Telegram channels</span>
+<h1>Explore the best <span>entertainment channels</span></h1>
+<p class="sub">Curated Indian entertainment on Telegram, for a general audience.</p>
+<ul class="checks"><li>Curated quality</li><li>Regular updates</li><li>Clear pricing</li></ul>
+<div class="actions"><a class="btn" href="#channels">Browse channels</a><a class="btn ghost" href="#contact">Contact to join</a></div>
+</div>
+<!-- To add your image: replace the inner div with <img src="banner.jpg" alt="Good Secrets"> -->
+<div class="frame"><div><strong>Your banner image here</strong><br><small>Landscape, 4:3 works best</small></div></div>
+</div>
+
+<section id="channels"><div class="wrap">
+<div class="head"><h2>Channel <span>types</span></h2><p>Choose from a range of Telegram channels</p></div>
+<div class="types">
+<div class="type"><i>✦</i><b>Indian Channels</b></div>
+<div class="type"><i>◎</i><b>Global Channels</b></div>
+<div class="type"><i>★</i><b>Premium Channels</b></div>
+<div class="type"><i>◆</i><b>VIP Channels</b></div>
+<div class="type"><i>▲</i><b>Trending Channels</b></div>
+</div></div></section>
+
+<section id="pricing"><div class="wrap">
+<div class="head"><h2>Our pricing <span>plans</span></h2><p>Buy a premium channel and get a Surprise Channel free</p></div>
+<div class="plans">
+<div class="plan"><h3>Basic</h3><div class="d">One month of access</div><div class="price">₹99 <small>/ month</small></div>
+<ul><li>One selected channel</li><li>Regular updates</li><li>Free Surprise Channel included</li></ul><a class="btn ghost" href="#contact">Join now</a></div>
+<div class="plan best"><span class="badge">Most popular</span><h3>Permanent</h3><div class="d">Pay once, stay in</div><div class="price">₹199 <small>/ one time</small></div>
+<ul><li>One selected channel</li><li>Daily updates</li><li>Free Surprise Channel included</li></ul><a class="btn" href="#contact">Join now</a></div>
+<div class="plan"><h3>Surprise</h3><div class="d">Bonus with any paid plan</div><div class="price">Free</div>
+<ul><li>Buy any channel, get one free</li><li>Rotating content mix</li><li>Creator updates</li></ul><a class="btn ghost" href="#contact">Claim with a plan</a></div>
+</div></div></section>
+
+<section id="categories"><div class="wrap">
+<div class="head"><h2>Indian <span>entertainment</span></h2><p>Curated Indian entertainment on Telegram, for a general audience.</p></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="head"><h2>Channel demo <span>gallery</span></h2><p>See what the channels look like (sample images)</p></div>
+<div class="gallery"><div class="shot">Your image here</div><div class="shot">Your image here</div><div class="shot">Your image here</div><div class="shot">Your image here</div></div>
+</div></section>
+
+<section id="why"><div class="wrap">
+<div class="head"><h2>Why choose <span>us?</span></h2><p>Your satisfaction is our priority</p></div>
+<div class="why">
+<div><b>Curated quality</b><span>Hand-picked content</span></div>
+<div><b>Fast delivery</b><span>Invite after payment</span></div>
+<div><b>Secure</b><span>Simple, clear process</span></div>
+<div><b>Lasting access</b><span>Permanent plan available</span></div>
+<div><b>Support</b><span>Replies on Telegram</span></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap"><div class="cta">
+<div><h2>Ready to join?</h2><p>Message us for channel details, pricing or any questions.</p>
+<!-- Replace YourUsername with your Telegram username -->
+<a class="btn" href="https://t.me/YourUsername" target="_blank" rel="noopener">Contact on Telegram</a></div>
+<div class="card"><h3>Contact details</h3><p>Telegram: <strong>@YourUsername</strong></p><p>Email: <strong>support@yourdomain.com</strong></p><p>Response time: <strong>5–30 min</strong></p></div>
+<div class="script">Great content,<br>delivered to you.</div>
+</div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Good Secrets. All rights reserved.</div></footer>
+</body>
+</html>
